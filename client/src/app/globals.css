@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root{
+  --background-primary : #FFFFFF;
+  --background-secondary: #E9F2FB;
+  --background-pink: #E51A5D;
+
+  --text-primary : #EFEFEF;
+  --text-secondary: #888888;
+  --text-dark-gray : #656565;
+  --text-black : #2C2C2C;
+  --text-blue-primary: #0059B2;
+  --text-blue-secondary: #2680D9;
+
+  --border-primary: #DCDCDC;
+  --border-secondary: #BDBDBD;
+}
+
+@theme inline {
+  /* Backgrounds */
+  --color-bg-primary: var(--background-primary);
+  --color-bg-secondary: var(--background-secondary);
+  --color-bg-pink: var(--background-pink);
+
+  /* Text */
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-dark-gray: var(--text-dark-gray);
+  --color-text-black: var(--text-black);
+  --color-text-blue-primary: var(--text-blue-primary);
+  --color-text-blue-secondary: var(--text-blue-secondary);
+
+  /* Borders */
+  --color-border-primary: var(--border-primary);
+  --color-border-secondary: var(--border-secondary);
+}
+
+
